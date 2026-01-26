@@ -3,6 +3,9 @@ apply {
     plugin "java-gradle-plugin"
 }
 
+group = Config.plugins.plugin_api.groupId
+version = Config.plugins.plugin_api.version
+
 gradlePlugin {
     plugins {
         apiPlugin {

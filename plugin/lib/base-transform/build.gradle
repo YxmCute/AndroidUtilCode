@@ -3,6 +3,9 @@ apply {
     plugin "java-gradle-plugin"
 }
 
+group = Config.modules.plugin_lib_base_transform.groupId
+version = Config.modules.plugin_lib_base_transform.version
+
 dependencies {
     compileOnly Config.plugins.plugin_gradle.path
     implementation Config.libs.commons_io.path

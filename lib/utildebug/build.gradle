@@ -3,7 +3,7 @@ dependencies {
     compileOnly Config.libs.androidx_material.path
 
     implementation Config.modules.lib_utilcode.dep
-    implementation Config.libs.swipe_panel.path
+    implementation project(':lib_swipe_panel')
     implementation Config.libs.photo_view.path
 
     testImplementation Config.libs.test_junit.path

@@ -7,8 +7,8 @@ dependencies {
     api Config.libs.androidx_multidex.path
     api Config.libs.androidx_constraint.path
     api Config.libs.kotlin.path
-    api Config.libs.free_proguard.path
-    api Config.libs.swipe_panel.path
+    api project(':lib_free_proguard')
+    api project(':lib_swipe_panel')
     api Config.libs.eventbus_lib.path
     compileOnly Config.modules.lib_utildebug_no_op.dep
 }

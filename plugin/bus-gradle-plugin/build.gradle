@@ -3,6 +3,9 @@ apply {
     plugin "java-gradle-plugin"
 }
 
+group = Config.plugins.plugin_bus.groupId
+version = Config.plugins.plugin_bus.version
+
 gradlePlugin {
     plugins {
         busPlugin {
