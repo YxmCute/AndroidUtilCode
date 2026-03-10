@@ -25,6 +25,8 @@
     {"name": "lib_subutil",               "isApply": true, "useLocal": true, "localPath": "./lib/subutil"},
     {"name": "lib_utilcode",              "isApply": true, "useLocal": true, "localPath": "./lib/utilcode", "remotePath": "com.blankj:utilcodex:$Config.versionName"},
     {"name": "lib_utildebug",             "isApply": true, "useLocal": true, "localPath": "./lib/utildebug"},
-    {"name": "lib_utildebug_no_op",       "isApply": true, "useLocal": true, "localPath": "./lib/utildebug-no-op"}
+    {"name": "lib_utildebug_no_op",       "isApply": true, "useLocal": true, "localPath": "./lib/utildebug-no-op"},
+    {"name": "lib_swipe_panel",           "isApply": true, "useLocal": true, "localPath": "./lib/external/SwipePanel/swipe-panel"},
+    {"name": "lib_free_proguard",         "isApply": true, "useLocal": true, "localPath": "./lib/external/FreeProGuard/free-proguard"}
   ]
 }

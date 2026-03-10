@@ -110,9 +110,9 @@ afterEvaluate {
         }
     }
 
-    signing {
-        sign publishing.publications
-    }
+//    signing {
+//        sign publishing.publications
+//    }
 }
 
 private void addDependency(Project project, def dependenciesNode, Dependency dep, String scope) {

@@ -37,6 +37,8 @@ class Config {
             lib_utilcode               : new ModuleConfig(isApply: true , useLocal: true , localPath: "./lib/utilcode", remotePath: "com.blankj:utilcodex:$Config.versionName"),
             lib_utildebug              : new ModuleConfig(isApply: true , useLocal: true , localPath: "./lib/utildebug"),
             lib_utildebug_no_op        : new ModuleConfig(isApply: true , useLocal: true , localPath: "./lib/utildebug-no-op"),
+            lib_swipe_panel            : new ModuleConfig(isApply: true , useLocal: true , localPath: "./lib/external/SwipePanel/swipe-panel"),
+            lib_free_proguard          : new ModuleConfig(isApply: true , useLocal: true , localPath: "./lib/external/FreeProGuard/free-proguard"),
             /*Don't delete this line*/
     ]
 
@@ -48,10 +50,10 @@ class Config {
 
             // 上传新版本插件更新 path 中的版本号，并设置 isApply = false
             // 通过 mavenLocal 上传本地版本，设置 isApply = true 即可应用插件来调试，最后通过 bintrayUpload 来发布插件
-            plugin_api     : new PluginConfig(isApply: true, useLocal: false, path: "com.blankj:api-gradle-plugin:1.5", id: "com.blankj.api"),
+            plugin_api     : new PluginConfig(isApply: true, useLocal: true, path: "com.blankj:api-gradle-plugin:1.5", id: "com.blankj.api"),
             //./gradlew clean :plugin_api-gradle-plugin:mavenLocal     // 上传到本地 mavenLocal
             //./gradlew clean :plugin_api-gradle-plugin:bintrayUpload  // 上传到 jcenter
-            plugin_bus     : new PluginConfig(isApply: true, useLocal: false, path: "com.blankj:bus-gradle-plugin:2.6", id: "com.blankj.bus"),
+            plugin_bus     : new PluginConfig(isApply: true, useLocal: true, path: "com.blankj:bus-gradle-plugin:2.6", id: "com.blankj.bus"),
             //./gradlew clean :plugin_bus-gradle-plugin:mavenLocal     // 上传到本地 mavenLocal
             //./gradlew clean :plugin_bus-gradle-plugin:bintrayUpload  // 上传到 jcenter
             plugin_buildSrc: new PluginConfig(isApply: false, useLocal: false, path: "com.blankj:buildSrc-plugin:1.0", id: "com.blankj.buildSrc"),
@@ -69,8 +71,8 @@ class Config {
 
             leakcanary         : new LibConfig(path: "com.squareup.leakcanary:leakcanary-android:2.1"),
 
-            free_proguard      : new LibConfig(path: "com.blankj:free-proguard:1.0.2"),
-            swipe_panel        : new LibConfig(path: "com.blankj:swipe-panel:1.2"),
+            free_proguard      : new LibConfig(path: "com.github.Blankj:FreeProGuard:master-SNAPSHOT"),
+            swipe_panel        : new LibConfig(path: "com.github.Blankj:SwipePanel:master-SNAPSHOT"),
 
             gson               : new LibConfig(path: "com.google.code.gson:gson:2.8.5"),
             glide              : new LibConfig(path: "com.github.bumptech.glide:glide:4.7.1"),
